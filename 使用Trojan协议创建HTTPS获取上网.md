@@ -75,20 +75,13 @@ curl -O https://raw.githubusercontent.com/pitech007/trojan/76dbf66c1e7aed225cffa
 > 如果提示curl: command not found，那是你的VPS没安装curl
 ubuntu/debian系统安装curl方法：
 ```
-apt-get update -y
-```
-或者
-```
-apt-get install curl -y
+apt-get update -y && apt-get install curl -y
 ```
 centos系统安装curl方法：
 ```
-yum update -y
+yum update -y && yum install curl -y
 ```
-或者
-```
-yum install curl -y
-```
+
 安装好curl同样安装可以脚本了
 > 如安装完成后，弹出的下载链接无法下载
 可以先运行 yum install vi -y 或 apt-get install vi -y 
