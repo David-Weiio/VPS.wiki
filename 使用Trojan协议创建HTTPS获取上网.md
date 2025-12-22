@@ -36,6 +36,8 @@ yum update -y && yum install curl -y
 ```
 curl https://get.acme.sh | sh
 ```
+apt-get install cron
+```
 3.完成之后运行以下命令：
 ```
 alias acme.sh=~/.acme.sh/acme.sh
@@ -56,6 +58,12 @@ acme.sh  --register-account  -m myemail@example.com --server zerossl
 ```
 其中，[myemail@example.com](mailto:myemail@example.com)改成你的邮箱，如邮箱为[12345@qq.com](mailto:12345@qq.com)，则完整命令为：
 acme.sh --register-account -m [12345@qq.com](mailto:12345@qq.com) --server Zerossl
+## 补充
+acme.sh --set-default-ca --server letsencrypt
+```
+
+acme.sh --register-account -m myemail@example.com
+```
 
 6.最后运行此命令，注意按提示将example.com改成你已解析的IP的域名：
 ```
